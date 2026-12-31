@@ -1,7 +1,3 @@
 # Smilora
 
-work in progress
-
-alomost done just fixing the UI
-
-almost done
+Smilora: for a dental clinic to manage appointments, follow-ups and WhatsApp reminders.
